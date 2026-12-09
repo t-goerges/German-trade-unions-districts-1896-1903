@@ -1,6 +1,6 @@
 # German trade unions by district, 1896–1903
 
-Membership of the social democratic (Free) trade unions in the German Empire, transcribed from the table appendix of Walter Troeltsch and Paul Hirschfeld (1905), *Die deutschen sozialdemokratischen Gewerkschaften. Untersuchungen und Materialien über ihre geographische Verbreitung 1896–1903*, Berlin: Heymann ([digital copy, Bayerische Staatsbibliothek](https://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb11127660-6)).
+Membership of the social democratic (Free) trade unions in the German Empire, transcribed from the table appendix of Walter Troeltsch and Paul Hirschfeld (1905), *Die deutschen sozialdemokratischen Gewerkschaften. Untersuchungen und Materialien über ihre geographische Verbreitung 1896–1903*, Berlin: Carl Heymanns Verlag ([digital copy, Bayerische Staatsbibliothek](https://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb11127660-6)).
 
 ## Tabellenanhang I: members by Regierungsbezirk
 
