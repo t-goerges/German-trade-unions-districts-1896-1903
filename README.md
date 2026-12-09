@@ -4,7 +4,7 @@ Membership of the social democratic (Free) trade unions in the German Empire, tr
 
 ## Tabellenanhang I: members by Regierungsbezirk
 
-Folder `Tabellenanhang I - Mitglieder der einzelnen Gewerkschaften 1896-1903 c) Preußische Regierungsbezirke`: 35 files, one per Prussian Regierungsbezirk. Berlin has its own file, Sigmaringen has none. Each row is one union.
+Folder `Tabellenanhang I - Mitglieder der einzelnen Gewerkschaften 1896-1903 c) Preußische Regierungsbezirke`: 36 files, one per Prussian Regierungsbezirk. The tables for Berlin and Sigmaringen (Hohenzollern) are printed under b) Preußische Provinzen in the book (pp. 23* and 33*).
 
 | Column | Content |
 | --- | --- |
