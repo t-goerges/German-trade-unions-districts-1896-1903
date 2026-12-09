@@ -2,8 +2,6 @@
 
 Membership of the social democratic (Free) trade unions in the German Empire, transcribed from the table appendix of Walter Troeltsch and Paul Hirschfeld (1905), *Die deutschen sozialdemokratischen Gewerkschaften. Untersuchungen und Materialien über ihre geographische Verbreitung 1896–1903*, Berlin: Heymann ([digital copy, Bayerische Staatsbibliothek](https://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb11127660-6)).
 
-In every file the data are on the first worksheet. The last row contains Excel sum formulas as a check and is not data.
-
 ## Tabellenanhang I: members by Regierungsbezirk
 
 Folder `Tabellenanhang I - Mitglieder der einzelnen Gewerkschaften 1896-1903 c) Preußische Regierungsbezirke`: 35 files, one per Prussian Regierungsbezirk. Berlin has its own file, Sigmaringen has none. Each row is one union.
