@@ -1,6 +1,6 @@
 # Troeltsch and Hirschfeld (1905): digitized tables
 
-Tables transcribed from Troeltsch, Walter, and Paul Hirschfeld. 1905. *Die deutschen sozialdemokratischen Gewerkschaften. Untersuchungen und Materialien über ihre geographische Verbreitung 1896–1903.* Berlin: Heymann. Digital copy: Bayerische Staatsbibliothek, <https://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb11127660-6>.
+Tables transcribed from Walter Troeltsch and Paul Hirschfeld (1905). *Die deutschen sozialdemokratischen Gewerkschaften. Untersuchungen und Materialien über ihre geographische Verbreitung 1896–1903.* Berlin: Heymann. Digital copy: Bayerische Staatsbibliothek, <https://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb11127660-6>.
 
 ## Files
 
