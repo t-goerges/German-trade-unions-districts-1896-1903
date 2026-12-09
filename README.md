@@ -13,7 +13,10 @@ Folder `Tabellenanhang I - Mitglieder der einzelnen Gewerkschaften 1896-1903 c) 
 | `Mitglieder Gewerkschaften` | Name of the union |
 | `1896` to `1903` | Number of members in that year |
 
-Cells without a number contain `-` or `.`, as printed in the source.
+Cells without a number contain one of two symbols, as defined in the source:
+
+- `-`: the union had no members in the Regierungsbezirk, according to the local branch records (Zahlstellenangaben).
+- `.`: the figures were missing.
 
 ## Tabellenanhang II: territorial shares by union
 
